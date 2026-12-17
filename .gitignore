@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+*.bak
+docs/
+riqing-backup-*.json
+*token*
+*credential*
+.DS_Store
+coverage
+.shot-*.png
+.edge-*/
+.smoke-*
